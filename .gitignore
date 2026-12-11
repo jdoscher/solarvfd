@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+.env.*
+!.env.example
+data/
+logs/
+*.log
+*.db
+*.db-*
+*token*.json
+
+# solarvfd
+fixtures/
+__pycache__/
